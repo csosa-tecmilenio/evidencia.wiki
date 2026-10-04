@@ -1,0 +1,2 @@
+> **Resumen del Sistema:**  
+> El **Sistema de Administración de Citas Médicas** es una solución portable desarrollada en Java que simplifica el registro de personal médico y pacientes, la programación de citas y la vinculación entre ellos. Incorpora autenticación mediante administrador y persistencia de datos transparente en archivos `.csv`.
